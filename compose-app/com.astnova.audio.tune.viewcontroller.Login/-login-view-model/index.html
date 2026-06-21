@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html class="no-js">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" charset="UTF-8">
+    <title>LoginViewModel</title>
+    <link href="../../../images/logo-icon.svg" rel="icon" type="image/svg">
+    <script>var pathToRoot = "../../../";</script>
+    <script>document.documentElement.classList.replace("no-js","js");</script>
+    <script>const storage = localStorage.getItem("dokka-dark-mode")
+    if (storage == null) {
+        const osDarkSchemePreferred = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        if (osDarkSchemePreferred === true) {
+            document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+    } else {
+        const savedDarkMode = JSON.parse(storage)
+        if(savedDarkMode === true) {
+            document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+    }
+    </script>
+<script type="text/javascript" src="https://unpkg.com/kotlin-playground@1/dist/playground.min.js" async="async"></script>
+<script type="text/javascript" src="../../../scripts/sourceset_dependencies.js" async="async"></script>
+<link href="../../../styles/style.css" rel="Stylesheet">
+<link href="../../../styles/main.css" rel="Stylesheet">
+<link href="../../../styles/prism.css" rel="Stylesheet">
+<link href="../../../styles/logo-styles.css" rel="Stylesheet">
+<link href="../../../styles/font-jb-sans-auto.css" rel="Stylesheet">
+<link href="../../../ui-kit/ui-kit.min.css" rel="Stylesheet">
+<script type="text/javascript" src="../../../scripts/clipboard.js" async="async"></script>
+<script type="text/javascript" src="../../../scripts/navigation-loader.js" async="async"></script>
+<script type="text/javascript" src="../../../scripts/platform-content-handler.js" async="async"></script>
+<script type="text/javascript" src="../../../scripts/main.js" defer="defer"></script>
+<script type="text/javascript" src="../../../scripts/prism.js" async="async"></script>
+<script type="text/javascript" src="../../../ui-kit/ui-kit.min.js" defer="defer"></script>
+<script type="text/javascript" src="../../../scripts/symbol-parameters-wrapper_deferred.js" defer="defer"></script>
+</head>
+<body>
+    <div class="root">
+    <nav class="navigation theme-dark" id="navigation-wrapper">
+            <a class="library-name--link" href="../../../index.html">
+                    composeApp
+            </a>
+        <button class="navigation-controls--btn navigation-controls--btn_toc ui-kit_mobile-only" id="toc-toggle"
+                type="button">Toggle table of contents
+        </button>
+        <div class="navigation-controls--break ui-kit_mobile-only"></div>
+        <div class="library-version" id="library-version">
+        </div>
+        <div class="navigation-controls">
+        <div class="filter-section filter-section_loading" id="filter-section">
+                <button class="platform-tag platform-selector jvm-like" data-active=""
+                        data-filter=":composeApp/jvmMain">jvm</button>
+            <div class="dropdown filter-section--dropdown" data-role="dropdown" id="filter-section-dropdown">
+                <button class="button button_dropdown filter-section--dropdown-toggle" role="combobox"
+                        data-role="dropdown-toggle"
+                        aria-controls="platform-tags-listbox"
+                        aria-haspopup="listbox"
+                        aria-expanded="false"
+                        aria-label="Toggle source sets"
+                ></button>
+                <ul role="listbox" id="platform-tags-listbox" class="dropdown--list" data-role="dropdown-listbox">
+                    <div class="dropdown--header"><span>Platform filter</span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close platform filter">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                        <li role="option" class="dropdown--option platform-selector-option jvm-like" tabindex="0">
+                            <label class="checkbox">
+                                <input type="checkbox" class="checkbox--input" id=":composeApp/jvmMain"
+                                       data-filter=":composeApp/jvmMain"/>
+                                <span class="checkbox--icon"></span>
+                                jvm
+                            </label>
+                        </li>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </div>
+            <button class="navigation-controls--btn navigation-controls--btn_theme" id="theme-toggle-button"
+                    type="button">Switch theme
+            </button>
+            <div class="navigation-controls--btn navigation-controls--btn_search" id="searchBar" role="button">Search in
+                API
+            </div>
+        </div>
+    </nav>
+        <div id="container">
+            <div class="sidebar" id="leftColumn">
+                <div class="dropdown theme-dark_mobile" data-role="dropdown" id="toc-dropdown">
+                    <ul role="listbox" id="toc-listbox" class="dropdown--list dropdown--list_toc-list"
+                        data-role="dropdown-listbox">
+                        <div class="dropdown--header">
+                            <span>
+                                    composeApp
+                            </span>
+                            <button class="button" data-role="dropdown-toggle" aria-label="Close table of contents">
+                                <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                            </button>
+                        </div>
+                        <div class="sidebar--inner" id="sideMenu"></div>
+                    </ul>
+                    <div class="dropdown--overlay"></div>
+                </div>
+            </div>
+            <div id="main">
+<div class="main-content" data-page-type="classlike" id="content" pageIds="composeApp::com.astnova.audio.tune.viewcontroller.Login/LoginViewModel///PointingToDeclaration//-995948804">
+  <div class="breadcrumbs"><a href="../../../index.html">composeApp</a><span class="delimiter">/</span><a href="../index.html">com.astnova.audio.tune.viewcontroller.Login</a><span class="delimiter">/</span><span class="current">LoginViewModel</span></div>
+  <div class="cover ">
+    <h1 class="cover"><span>Login</span><wbr></wbr><span>View</span><wbr></wbr><span><span>Model</span></span></h1>
+    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":composeApp/jvmMain"><div class="symbol monospace"><span class="token keyword">class </span><a href="index.html">LoginViewModel</a> : <a href="../../com.astnova.audio.tune.message/-view-model-base/index.html">ViewModelBase</a></div><p class="paragraph">ViewModel for the Login screen.</p><p class="paragraph"><a href="index.html">LoginViewModel</a> manages the user input for credentials, authentication state, and interactions with the <a href="../../com.astnova.audio.tune.service/-user-service/index.html">UserService</a> to perform logins.</p></div></div>
+  </div>
+  <div class="tabbedcontent">
+    <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="CONSTRUCTOR,TYPE,PROPERTY,FUNCTION">Members</button></div>
+    <div class="tabs-section-body">
+      <div data-togglable="CONSTRUCTOR">
+        <h2 class="">Constructors</h2>
+        <div class="table"><a data-name="1991031504%2FConstructors%2F-995948804" anchor-label="LoginViewModel" id="1991031504%2FConstructors%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+          <div class="table-row" data-togglable="CONSTRUCTOR" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-login-view-model.html"><span>Login</span><wbr></wbr><span>View</span><wbr></wbr><span><span>Model</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1991031504%2FConstructors%2F-995948804"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":composeApp/jvmMain"><div class="symbol monospace"><span class="token keyword">constructor</span><span class="token punctuation">(</span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-togglable="PROPERTY">
+        <h2 class="">Properties</h2>
+        <div class="table"><a data-name="1795275802%2FProperties%2F-995948804" anchor-label="arguments" id="1795275802%2FProperties%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+          <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../../com.astnova.audio.tune.message/-view-model-base/arguments.html"><span><span>arguments</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1795275802%2FProperties%2F-995948804"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":composeApp/jvmMain"><div class="symbol monospace"><span class="token keyword">var </span><a href="../../com.astnova.audio.tune.message/-view-model-base/arguments.html">arguments</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-mutable-map/index.html">MutableMap</a><span class="token operator">&lt;</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token punctuation">, </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-any/index.html">Any</a><span class="token operator">&gt;</span><span class="token operator">?</span></div><div class="brief "><p class="paragraph">Arguments passed to this ViewModel from the navigation system.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="583091019%2FProperties%2F-995948804" anchor-label="children" id="583091019%2FProperties%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+          <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../../com.astnova.audio.tune.message/-view-model-base/children.html"><span><span>children</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="583091019%2FProperties%2F-995948804"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":composeApp/jvmMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="../../com.astnova.audio.tune.message/-view-model-base/children.html">children</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-map/index.html">Map</a><span class="token operator">&lt;</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token punctuation">, </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-any/index.html">Any</a><span class="token operator">&gt;</span></div><div class="brief "><p class="paragraph">Map of registered child ViewModels or components.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="329294238%2FProperties%2F-995948804" anchor-label="index" id="329294238%2FProperties%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+          <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../../com.astnova.audio.tune.message/-view-model-base/--index--.html"><span><span>index</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="329294238%2FProperties%2F-995948804"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":composeApp/jvmMain"><div class="symbol monospace"><span class="token keyword">var </span><a href="../../com.astnova.audio.tune.message/-view-model-base/--index--.html">index</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The index of this instance if it belongs to a collection of similar ViewModels.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1793164609%2FProperties%2F-995948804" anchor-label="name" id="-1793164609%2FProperties%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+          <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../../com.astnova.audio.tune.message/-view-model-base/name.html"><span><span>name</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1793164609%2FProperties%2F-995948804"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":composeApp/jvmMain"><div class="symbol monospace"><span class="token keyword">var </span><a href="../../com.astnova.audio.tune.message/-view-model-base/name.html">name</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">The registration name of this ViewModel (used in paths).</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1316267584%2FProperties%2F-995948804" anchor-label="parent" id="1316267584%2FProperties%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+          <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../../com.astnova.audio.tune.message/-view-model-base/parent.html"><span><span>parent</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1316267584%2FProperties%2F-995948804"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":composeApp/jvmMain"><div class="symbol monospace"><span class="token keyword">var </span><a href="../../com.astnova.audio.tune.message/-view-model-base/parent.html">parent</a><span class="token operator">: </span><a href="../../com.astnova.audio.tune.message/-view-model-base/index.html">ViewModelBase</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">The parent ViewModel in the hierarchy.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="2122429029%2FProperties%2F-995948804" anchor-label="path" id="2122429029%2FProperties%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+          <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../../com.astnova.audio.tune.message/-view-model-base/path.html"><span><span>path</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="2122429029%2FProperties%2F-995948804"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":composeApp/jvmMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="../../com.astnova.audio.tune.message/-view-model-base/path.html">path</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">The full logical path of this ViewModel, calculated from the root.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="528663250%2FProperties%2F-995948804" anchor-label="uiState" id="528663250%2FProperties%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+          <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="ui-state.html"><span>ui</span><wbr></wbr><span><span>State</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="528663250%2FProperties%2F-995948804"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":composeApp/jvmMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="ui-state.html">uiState</a><span class="token operator">: </span><a href="../-login-ui-state/index.html">LoginUiState</a></div><div class="brief "><p class="paragraph">Observable state of the login UI.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-togglable="FUNCTION">
+        <h2 class="">Functions</h2>
+        <div class="table"><a data-name="135376141%2FFunctions%2F-995948804" anchor-label="addChild" id="135376141%2FFunctions%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+          <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../../com.astnova.audio.tune.message/-view-model-base/add-child.html"><span>add</span><wbr></wbr><span><span>Child</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="135376141%2FFunctions%2F-995948804"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":composeApp/jvmMain"><div class="symbol monospace"><span class="token keyword">fun </span><a href="../../com.astnova.audio.tune.message/-view-model-base/add-child.html"><span class="token function">addChild</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">name<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token punctuation">, </span></span><span class="parameter ">viewModel<span class="token operator">: </span><a href="../../com.astnova.audio.tune.message/-view-model-base/index.html">ViewModelBase</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Registers a child ViewModel with this parent.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="978795377%2FFunctions%2F-995948804" anchor-label="addCloseable" id="978795377%2FFunctions%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+          <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../../com.astnova.audio.tune.viewcontroller.test/-test-view-model/index.html#383812252%2FFunctions%2F-995948804"><span>add</span><wbr></wbr><span><span>Closeable</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="978795377%2FFunctions%2F-995948804"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":composeApp/jvmMain"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="../../com.astnova.audio.tune.viewcontroller.test/-test-view-model/index.html#383812252%2FFunctions%2F-995948804"><span class="token function">addCloseable</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">closeable<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-auto-closeable/index.html">AutoCloseable</a></span></span><span class="token punctuation">)</span></div><div class="symbol monospace"><span class="token keyword">fun </span><a href="../../com.astnova.audio.tune.viewcontroller.test/-test-view-model/index.html#1722490497%2FFunctions%2F-995948804"><span class="token function">addCloseable</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">key<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token punctuation">, </span></span><span class="parameter ">closeable<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-auto-closeable/index.html">AutoCloseable</a></span></span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="571153130%2FFunctions%2F-995948804" anchor-label="get" id="571153130%2FFunctions%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+          <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../../com.astnova.audio.tune.message/-view-model-base/get.html"><span><span>get</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="571153130%2FFunctions%2F-995948804"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":composeApp/jvmMain"><div class="symbol monospace"><span class="token keyword">operator </span><span class="token keyword">fun </span><a href="../../com.astnova.audio.tune.message/-view-model-base/get.html"><span class="token function">get</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">name<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="../../com.astnova.audio.tune.message/-view-model-base/index.html">ViewModelBase</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">Convenient accessor for children using path syntax.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1612625856%2FFunctions%2F-995948804" anchor-label="getChild" id="1612625856%2FFunctions%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+          <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../../com.astnova.audio.tune.message/-view-model-base/get-child.html"><span>get</span><wbr></wbr><span><span>Child</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1612625856%2FFunctions%2F-995948804"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":composeApp/jvmMain"><div class="symbol monospace"><span class="token keyword">fun </span><a href="../../com.astnova.audio.tune.message/-view-model-base/get-child.html"><span class="token function">getChild</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">name<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="../../com.astnova.audio.tune.message/-view-model-base/index.html">ViewModelBase</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">Retrieves a child ViewModel by its name or indexed name (e.g., &quot;item0&quot;).</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1074673936%2FFunctions%2F-995948804" anchor-label="getChildAsList" id="1074673936%2FFunctions%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+          <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../../com.astnova.audio.tune.message/-view-model-base/get-child-as-list.html"><span>get</span><wbr></wbr><span>Child</span><wbr></wbr><span>As</span><wbr></wbr><span><span>List</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1074673936%2FFunctions%2F-995948804"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":composeApp/jvmMain"><div class="symbol monospace"><span class="token keyword">fun </span><a href="../../com.astnova.audio.tune.message/-view-model-base/get-child-as-list.html"><span class="token function">getChildAsList</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">name<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a><span class="token operator">&lt;</span><a href="../../com.astnova.audio.tune.message/-view-model-base/index.html">ViewModelBase</a><span class="token operator">&gt;</span><span class="token operator">?</span></div><div class="brief "><p class="paragraph">Retrieves a child as a list, even if it is registered as a single instance.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1102255800%2FFunctions%2F-995948804" anchor-label="getCloseable" id="1102255800%2FFunctions%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+          <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../../com.astnova.audio.tune.viewcontroller.test/-test-view-model/index.html#1102255800%2FFunctions%2F-995948804"><span>get</span><wbr></wbr><span><span>Closeable</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1102255800%2FFunctions%2F-995948804"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":composeApp/jvmMain"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="../../com.astnova.audio.tune.viewcontroller.test/-test-view-model/index.html#1102255800%2FFunctions%2F-995948804">T</a><span class="token operator"> : </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-auto-closeable/index.html">AutoCloseable</a><span class="token operator">&gt; </span><a href="../../com.astnova.audio.tune.viewcontroller.test/-test-view-model/index.html#1102255800%2FFunctions%2F-995948804"><span class="token function">getCloseable</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">key<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="../../com.astnova.audio.tune.viewcontroller.test/-test-view-model/index.html#1102255800%2FFunctions%2F-995948804">T</a><span class="token operator">?</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1370007494%2FFunctions%2F-995948804" anchor-label="login" id="1370007494%2FFunctions%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+          <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="login.html"><span><span>login</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1370007494%2FFunctions%2F-995948804"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":composeApp/jvmMain"><div class="symbol monospace"><span class="token keyword">fun </span><a href="login.html"><span class="token function">login</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Initiates the login process asynchronously. Validates credentials against hardcoded values for demo/admin access and calls the remote <a href="../../com.astnova.audio.tune.service/-user-service/index.html">UserService</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1964004195%2FFunctions%2F-995948804" anchor-label="onIdChange" id="1964004195%2FFunctions%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+          <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="on-id-change.html"><span>on</span><wbr></wbr><span>Id</span><wbr></wbr><span><span>Change</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1964004195%2FFunctions%2F-995948804"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":composeApp/jvmMain"><div class="symbol monospace"><span class="token keyword">fun </span><a href="on-id-change.html"><span class="token function">onIdChange</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">value<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Updates the ID field in the UI state.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="21209679%2FFunctions%2F-995948804" anchor-label="onPwChange" id="21209679%2FFunctions%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+          <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="on-pw-change.html"><span>on</span><wbr></wbr><span>Pw</span><wbr></wbr><span><span>Change</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="21209679%2FFunctions%2F-995948804"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":composeApp/jvmMain"><div class="symbol monospace"><span class="token keyword">fun </span><a href="on-pw-change.html"><span class="token function">onPwChange</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">value<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Updates the password field in the UI state.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="236041297%2FFunctions%2F-995948804" anchor-label="removeChild" id="236041297%2FFunctions%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+          <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../../com.astnova.audio.tune.message/-view-model-base/remove-child.html"><span>remove</span><wbr></wbr><span><span>Child</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="236041297%2FFunctions%2F-995948804"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":composeApp/jvmMain"><div class="symbol monospace"><span class="token keyword">fun </span><a href="../../com.astnova.audio.tune.message/-view-model-base/remove-child.html"><span class="token function">removeChild</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">name<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Removes a child ViewModel by name.</p></div><div class="symbol monospace"><span class="token keyword">fun </span><a href="../../com.astnova.audio.tune.message/-view-model-base/remove-child.html"><span class="token function">removeChild</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">name<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token punctuation">, </span></span><span class="parameter ">index<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Removes a specific child instance from a collection.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1832323737%2FFunctions%2F-995948804" anchor-label="removeChildren" id="-1832323737%2FFunctions%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+          <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../../com.astnova.audio.tune.message/-view-model-base/remove-children.html"><span>remove</span><wbr></wbr><span><span>Children</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1832323737%2FFunctions%2F-995948804"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":composeApp/jvmMain"><div class="symbol monospace"><span class="token keyword">fun </span><a href="../../com.astnova.audio.tune.message/-view-model-base/remove-children.html"><span class="token function">removeChildren</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Removes all child ViewModels.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="2101076889%2FFunctions%2F-995948804" anchor-label="siblings" id="2101076889%2FFunctions%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+          <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../../com.astnova.audio.tune.message/-view-model-base/siblings.html"><span><span>siblings</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="2101076889%2FFunctions%2F-995948804"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":composeApp/jvmMain"><div class="symbol monospace"><span class="token keyword">fun </span><a href="../../com.astnova.audio.tune.message/-view-model-base/siblings.html"><span class="token function">siblings</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-map/index.html">Map</a><span class="token operator">&lt;</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token punctuation">, </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-any/index.html">Any</a><span class="token operator">&gt;</span><span class="token operator">?</span></div><div class="brief "><p class="paragraph">Returns all sibling ViewModels that share the same parent.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1587620512%2FFunctions%2F-995948804" anchor-label="viewLoaded" id="-1587620512%2FFunctions%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+          <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../../com.astnova.audio.tune.message/-view-model-base/view-loaded.html"><span>view</span><wbr></wbr><span><span>Loaded</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1587620512%2FFunctions%2F-995948804"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":composeApp/jvmMain"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="../../com.astnova.audio.tune.message/-view-model-base/view-loaded.html"><span class="token function">viewLoaded</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Lifecycle hook called when the view associated with this ViewModel is loaded.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1590350247%2FFunctions%2F-995948804" anchor-label="viewUnloaded" id="1590350247%2FFunctions%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+          <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../../com.astnova.audio.tune.message/-view-model-base/view-unloaded.html"><span>view</span><wbr></wbr><span><span>Unloaded</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1590350247%2FFunctions%2F-995948804"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":composeApp/jvmMain"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="../../com.astnova.audio.tune.message/-view-model-base/view-unloaded.html"><span class="token function">viewUnloaded</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Lifecycle hook called when the view associated with this ViewModel is removed.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1309254172%2FFunctions%2F-995948804" anchor-label="viewWillDisappear" id="-1309254172%2FFunctions%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+          <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../../com.astnova.audio.tune.message/-view-model-base/view-will-disappear.html"><span>view</span><wbr></wbr><span>Will</span><wbr></wbr><span><span>Disappear</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1309254172%2FFunctions%2F-995948804"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":composeApp/jvmMain"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="../../com.astnova.audio.tune.message/-view-model-base/view-will-disappear.html"><span class="token function">viewWillDisappear</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Lifecycle hook called when the view is about to navigate away.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    <div class="footer">
+        <a href="#content" id="go-to-top-link" class="footer--button footer--button_go-to-top"></a>
+        <span>© 2026 Copyright</span>
+        <span class="pull-right">
+            <span>Generated by </span>
+            <a class="footer--link footer--link_external" href="https://github.com/Kotlin/dokka">
+                <span>dokka</span>
+            </a>
+        </span>
+    </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

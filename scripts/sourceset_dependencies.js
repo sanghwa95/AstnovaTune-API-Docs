@@ -1,0 +1,1 @@
+sourceset_dependencies='{":composeApp/commonMain":[],":composeApp/jvmMain":[":composeApp/commonMain"]}'

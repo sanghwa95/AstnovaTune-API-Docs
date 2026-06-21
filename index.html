@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html class="no-js">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" charset="UTF-8">
+    <title>composeApp</title>
+    <link href="images/logo-icon.svg" rel="icon" type="image/svg">
+    <script>var pathToRoot = "";</script>
+    <script>document.documentElement.classList.replace("no-js","js");</script>
+    <script>const storage = localStorage.getItem("dokka-dark-mode")
+    if (storage == null) {
+        const osDarkSchemePreferred = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        if (osDarkSchemePreferred === true) {
+            document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+    } else {
+        const savedDarkMode = JSON.parse(storage)
+        if(savedDarkMode === true) {
+            document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+    }
+    </script>
+<script type="text/javascript" src="https://unpkg.com/kotlin-playground@1/dist/playground.min.js" async="async"></script>
+<script type="text/javascript" src="scripts/sourceset_dependencies.js" async="async"></script>
+<link href="styles/style.css" rel="Stylesheet">
+<link href="styles/main.css" rel="Stylesheet">
+<link href="styles/prism.css" rel="Stylesheet">
+<link href="styles/logo-styles.css" rel="Stylesheet">
+<link href="styles/font-jb-sans-auto.css" rel="Stylesheet">
+<link href="ui-kit/ui-kit.min.css" rel="Stylesheet">
+<script type="text/javascript" src="scripts/clipboard.js" async="async"></script>
+<script type="text/javascript" src="scripts/navigation-loader.js" async="async"></script>
+<script type="text/javascript" src="scripts/platform-content-handler.js" async="async"></script>
+<script type="text/javascript" src="scripts/main.js" defer="defer"></script>
+<script type="text/javascript" src="scripts/prism.js" async="async"></script>
+<script type="text/javascript" src="ui-kit/ui-kit.min.js" defer="defer"></script>
+<script type="text/javascript" src="scripts/symbol-parameters-wrapper_deferred.js" defer="defer"></script>
+</head>
+<body>
+    <div class="root">
+    <nav class="navigation theme-dark" id="navigation-wrapper">
+            <a class="library-name--link" href="index.html">
+                    composeApp
+            </a>
+        <button class="navigation-controls--btn navigation-controls--btn_toc ui-kit_mobile-only" id="toc-toggle"
+                type="button">Toggle table of contents
+        </button>
+        <div class="navigation-controls--break ui-kit_mobile-only"></div>
+        <div class="library-version" id="library-version">
+        </div>
+        <div class="navigation-controls">
+        <div class="filter-section filter-section_loading" id="filter-section">
+                <button class="platform-tag platform-selector jvm-like" data-active=""
+                        data-filter=":composeApp/jvmMain">jvm</button>
+            <div class="dropdown filter-section--dropdown" data-role="dropdown" id="filter-section-dropdown">
+                <button class="button button_dropdown filter-section--dropdown-toggle" role="combobox"
+                        data-role="dropdown-toggle"
+                        aria-controls="platform-tags-listbox"
+                        aria-haspopup="listbox"
+                        aria-expanded="false"
+                        aria-label="Toggle source sets"
+                ></button>
+                <ul role="listbox" id="platform-tags-listbox" class="dropdown--list" data-role="dropdown-listbox">
+                    <div class="dropdown--header"><span>Platform filter</span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close platform filter">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                        <li role="option" class="dropdown--option platform-selector-option jvm-like" tabindex="0">
+                            <label class="checkbox">
+                                <input type="checkbox" class="checkbox--input" id=":composeApp/jvmMain"
+                                       data-filter=":composeApp/jvmMain"/>
+                                <span class="checkbox--icon"></span>
+                                jvm
+                            </label>
+                        </li>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </div>
+            <button class="navigation-controls--btn navigation-controls--btn_theme" id="theme-toggle-button"
+                    type="button">Switch theme
+            </button>
+            <div class="navigation-controls--btn navigation-controls--btn_search" id="searchBar" role="button">Search in
+                API
+            </div>
+        </div>
+    </nav>
+        <div id="container">
+            <div class="sidebar" id="leftColumn">
+                <div class="dropdown theme-dark_mobile" data-role="dropdown" id="toc-dropdown">
+                    <ul role="listbox" id="toc-listbox" class="dropdown--list dropdown--list_toc-list"
+                        data-role="dropdown-listbox">
+                        <div class="dropdown--header">
+                            <span>
+                                    composeApp
+                            </span>
+                            <button class="button" data-role="dropdown-toggle" aria-label="Close table of contents">
+                                <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                            </button>
+                        </div>
+                        <div class="sidebar--inner" id="sideMenu"></div>
+                    </ul>
+                    <div class="dropdown--overlay"></div>
+                </div>
+            </div>
+            <div id="main">
+<div class="main-content" id="content" pageIds="composeApp::////PointingToDeclaration//-995948804">
+  <div class="breadcrumbs"></div>
+  <div class="cover ">
+    <h1 class="cover"><span>compose</span><wbr></wbr><span><span>App</span></span></h1>
+  </div>
+  <h2 class="">Packages</h2>
+  <div class="table"><a data-name="-1498520705%2FPackages%2F-995948804" anchor-label="com.astnova.audio.tune" id="-1498520705%2FPackages%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+    <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="compose-app/com.astnova.audio.tune/index.html">com.astnova.audio.tune</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1498520705%2FPackages%2F-995948804"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">jvm</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="-2073912651%2FPackages%2F-995948804" anchor-label="com.astnova.audio.tune.annotations" id="-2073912651%2FPackages%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+    <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="compose-app/com.astnova.audio.tune.annotations/index.html">com.astnova.audio.tune.annotations</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-2073912651%2FPackages%2F-995948804"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">jvm</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="-1923864232%2FPackages%2F-995948804" anchor-label="com.astnova.audio.tune.message" id="-1923864232%2FPackages%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+    <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="compose-app/com.astnova.audio.tune.message/index.html">com.astnova.audio.tune.message</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1923864232%2FPackages%2F-995948804"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">jvm</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="661167546%2FPackages%2F-995948804" anchor-label="com.astnova.audio.tune.model" id="661167546%2FPackages%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+    <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="compose-app/com.astnova.audio.tune.model/index.html">com.astnova.audio.tune.model</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="661167546%2FPackages%2F-995948804"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">jvm</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="-897172359%2FPackages%2F-995948804" anchor-label="com.astnova.audio.tune.model.enum" id="-897172359%2FPackages%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+    <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="compose-app/com.astnova.audio.tune.model.enum/index.html">com.astnova.audio.tune.model.enum</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-897172359%2FPackages%2F-995948804"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">jvm</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="1911313134%2FPackages%2F-995948804" anchor-label="com.astnova.audio.tune.net" id="1911313134%2FPackages%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+    <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="compose-app/com.astnova.audio.tune.net/index.html">com.astnova.audio.tune.net</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1911313134%2FPackages%2F-995948804"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">jvm</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="710617524%2FPackages%2F-995948804" anchor-label="com.astnova.audio.tune.plot" id="710617524%2FPackages%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+    <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="compose-app/com.astnova.audio.tune.plot/index.html">com.astnova.audio.tune.plot</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="710617524%2FPackages%2F-995948804"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">jvm</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="-189083002%2FPackages%2F-995948804" anchor-label="com.astnova.audio.tune.service" id="-189083002%2FPackages%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+    <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="compose-app/com.astnova.audio.tune.service/index.html">com.astnova.audio.tune.service</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-189083002%2FPackages%2F-995948804"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">jvm</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="147518869%2FPackages%2F-995948804" anchor-label="com.astnova.audio.tune.util" id="147518869%2FPackages%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+    <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="compose-app/com.astnova.audio.tune.util/index.html">com.astnova.audio.tune.util</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="147518869%2FPackages%2F-995948804"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">jvm</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="642216565%2FPackages%2F-995948804" anchor-label="com.astnova.audio.tune.values" id="642216565%2FPackages%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+    <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="compose-app/com.astnova.audio.tune.values/index.html">com.astnova.audio.tune.values</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="642216565%2FPackages%2F-995948804"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">jvm</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="885334374%2FPackages%2F-995948804" anchor-label="com.astnova.audio.tune.viewcontroller.dialog" id="885334374%2FPackages%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+    <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="compose-app/com.astnova.audio.tune.viewcontroller.dialog/index.html">com.astnova.audio.tune.viewcontroller.dialog</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="885334374%2FPackages%2F-995948804"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">jvm</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="863823197%2FPackages%2F-995948804" anchor-label="com.astnova.audio.tune.viewcontroller.Home" id="863823197%2FPackages%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+    <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="compose-app/com.astnova.audio.tune.viewcontroller.Home/index.html">com.astnova.audio.tune.viewcontroller.Home</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="863823197%2FPackages%2F-995948804"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">jvm</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="-383473464%2FPackages%2F-995948804" anchor-label="com.astnova.audio.tune.viewcontroller.layout" id="-383473464%2FPackages%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+    <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="compose-app/com.astnova.audio.tune.viewcontroller.layout/index.html">com.astnova.audio.tune.viewcontroller.layout</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-383473464%2FPackages%2F-995948804"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">jvm</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="-194759246%2FPackages%2F-995948804" anchor-label="com.astnova.audio.tune.viewcontroller.layout.dialog" id="-194759246%2FPackages%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+    <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="compose-app/com.astnova.audio.tune.viewcontroller.layout.dialog/index.html">com.astnova.audio.tune.viewcontroller.layout.dialog</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-194759246%2FPackages%2F-995948804"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">jvm</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="-1996587587%2FPackages%2F-995948804" anchor-label="com.astnova.audio.tune.viewcontroller.layout.item" id="-1996587587%2FPackages%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+    <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="compose-app/com.astnova.audio.tune.viewcontroller.layout.item/index.html">com.astnova.audio.tune.viewcontroller.layout.item</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1996587587%2FPackages%2F-995948804"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">jvm</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="-208997841%2FPackages%2F-995948804" anchor-label="com.astnova.audio.tune.viewcontroller.Login" id="-208997841%2FPackages%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+    <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="compose-app/com.astnova.audio.tune.viewcontroller.Login/index.html">com.astnova.audio.tune.viewcontroller.Login</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-208997841%2FPackages%2F-995948804"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">jvm</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="1783837506%2FPackages%2F-995948804" anchor-label="com.astnova.audio.tune.viewcontroller.peq" id="1783837506%2FPackages%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+    <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="compose-app/com.astnova.audio.tune.viewcontroller.peq/index.html">com.astnova.audio.tune.viewcontroller.peq</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1783837506%2FPackages%2F-995948804"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">jvm</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="-48070209%2FPackages%2F-995948804" anchor-label="com.astnova.audio.tune.viewcontroller.player" id="-48070209%2FPackages%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+    <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="compose-app/com.astnova.audio.tune.viewcontroller.player/index.html">com.astnova.audio.tune.viewcontroller.player</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-48070209%2FPackages%2F-995948804"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">jvm</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="-234574755%2FPackages%2F-995948804" anchor-label="com.astnova.audio.tune.viewcontroller.Preset" id="-234574755%2FPackages%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+    <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="compose-app/com.astnova.audio.tune.viewcontroller.Preset/index.html">com.astnova.audio.tune.viewcontroller.Preset</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-234574755%2FPackages%2F-995948804"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">jvm</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="1976820942%2FPackages%2F-995948804" anchor-label="com.astnova.audio.tune.viewcontroller.Preview" id="1976820942%2FPackages%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+    <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="compose-app/com.astnova.audio.tune.viewcontroller.Preview/index.html">com.astnova.audio.tune.viewcontroller.Preview</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1976820942%2FPackages%2F-995948804"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">jvm</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="411564513%2FPackages%2F-995948804" anchor-label="com.astnova.audio.tune.viewcontroller.storage" id="411564513%2FPackages%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+    <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="compose-app/com.astnova.audio.tune.viewcontroller.storage/index.html">com.astnova.audio.tune.viewcontroller.storage</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="411564513%2FPackages%2F-995948804"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">jvm</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="-1263427792%2FPackages%2F-995948804" anchor-label="com.astnova.audio.tune.viewcontroller.test" id="-1263427792%2FPackages%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+    <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="compose-app/com.astnova.audio.tune.viewcontroller.test/index.html">com.astnova.audio.tune.viewcontroller.test</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1263427792%2FPackages%2F-995948804"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">jvm</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="238556589%2FPackages%2F-995948804" anchor-label="com.astnova.framework.graphic" id="238556589%2FPackages%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+    <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="compose-app/com.astnova.framework.graphic/index.html">com.astnova.framework.graphic</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="238556589%2FPackages%2F-995948804"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">jvm</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="2057669863%2FPackages%2F-995948804" anchor-label="com.astnova.framework.math" id="2057669863%2FPackages%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+    <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="compose-app/com.astnova.framework.math/index.html">com.astnova.framework.math</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="2057669863%2FPackages%2F-995948804"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">jvm</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="-405345175%2FPackages%2F-995948804" anchor-label="com.astnova.framework.media" id="-405345175%2FPackages%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+    <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="compose-app/com.astnova.framework.media/index.html">com.astnova.framework.media</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-405345175%2FPackages%2F-995948804"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">jvm</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="-2014104626%2FPackages%2F-995948804" anchor-label="com.astnova.framework.meter" id="-2014104626%2FPackages%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+    <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="compose-app/com.astnova.framework.meter/index.html">com.astnova.framework.meter</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-2014104626%2FPackages%2F-995948804"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">jvm</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="-1910382265%2FPackages%2F-995948804" anchor-label="com.astnova.framework.signal" id="-1910382265%2FPackages%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+    <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="compose-app/com.astnova.framework.signal/index.html">com.astnova.framework.signal</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1910382265%2FPackages%2F-995948804"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">jvm</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+<a data-name="490852705%2FPackages%2F-995948804" anchor-label="com.astnova.framework.util" id="490852705%2FPackages%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+    <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+      <div>
+        <div class="main-subrow ">
+          <div class=""><span class="inline-flex">
+              <div><a href="compose-app/com.astnova.framework.util/index.html">com.astnova.framework.util</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="490852705%2FPackages%2F-995948804"></span>
+                <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+              </span></span></div>
+          <div class="pull-right">
+            <div class="platform-tags no-gutters">
+              <div class="platform-tag jvm-like">jvm</div>
+            </div>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+  </div>
+</div>
+    <div class="footer">
+        <a href="#content" id="go-to-top-link" class="footer--button footer--button_go-to-top"></a>
+        <span>© 2026 Copyright</span>
+        <span class="pull-right">
+            <span>Generated by </span>
+            <a class="footer--link footer--link_external" href="https://github.com/Kotlin/dokka">
+                <span>dokka</span>
+            </a>
+        </span>
+    </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

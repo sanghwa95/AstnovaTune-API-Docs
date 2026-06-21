@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html class="no-js">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" charset="UTF-8">
+    <title>com.astnova.audio.tune.model</title>
+    <link href="../../images/logo-icon.svg" rel="icon" type="image/svg">
+    <script>var pathToRoot = "../../";</script>
+    <script>document.documentElement.classList.replace("no-js","js");</script>
+    <script>const storage = localStorage.getItem("dokka-dark-mode")
+    if (storage == null) {
+        const osDarkSchemePreferred = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        if (osDarkSchemePreferred === true) {
+            document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+    } else {
+        const savedDarkMode = JSON.parse(storage)
+        if(savedDarkMode === true) {
+            document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+    }
+    </script>
+<script type="text/javascript" src="https://unpkg.com/kotlin-playground@1/dist/playground.min.js" async="async"></script>
+<script type="text/javascript" src="../../scripts/sourceset_dependencies.js" async="async"></script>
+<link href="../../styles/style.css" rel="Stylesheet">
+<link href="../../styles/main.css" rel="Stylesheet">
+<link href="../../styles/prism.css" rel="Stylesheet">
+<link href="../../styles/logo-styles.css" rel="Stylesheet">
+<link href="../../styles/font-jb-sans-auto.css" rel="Stylesheet">
+<link href="../../ui-kit/ui-kit.min.css" rel="Stylesheet">
+<script type="text/javascript" src="../../scripts/clipboard.js" async="async"></script>
+<script type="text/javascript" src="../../scripts/navigation-loader.js" async="async"></script>
+<script type="text/javascript" src="../../scripts/platform-content-handler.js" async="async"></script>
+<script type="text/javascript" src="../../scripts/main.js" defer="defer"></script>
+<script type="text/javascript" src="../../scripts/prism.js" async="async"></script>
+<script type="text/javascript" src="../../ui-kit/ui-kit.min.js" defer="defer"></script>
+<script type="text/javascript" src="../../scripts/symbol-parameters-wrapper_deferred.js" defer="defer"></script>
+</head>
+<body>
+    <div class="root">
+    <nav class="navigation theme-dark" id="navigation-wrapper">
+            <a class="library-name--link" href="../../index.html">
+                    composeApp
+            </a>
+        <button class="navigation-controls--btn navigation-controls--btn_toc ui-kit_mobile-only" id="toc-toggle"
+                type="button">Toggle table of contents
+        </button>
+        <div class="navigation-controls--break ui-kit_mobile-only"></div>
+        <div class="library-version" id="library-version">
+        </div>
+        <div class="navigation-controls">
+        <div class="filter-section filter-section_loading" id="filter-section">
+                <button class="platform-tag platform-selector jvm-like" data-active=""
+                        data-filter=":composeApp/jvmMain">jvm</button>
+            <div class="dropdown filter-section--dropdown" data-role="dropdown" id="filter-section-dropdown">
+                <button class="button button_dropdown filter-section--dropdown-toggle" role="combobox"
+                        data-role="dropdown-toggle"
+                        aria-controls="platform-tags-listbox"
+                        aria-haspopup="listbox"
+                        aria-expanded="false"
+                        aria-label="Toggle source sets"
+                ></button>
+                <ul role="listbox" id="platform-tags-listbox" class="dropdown--list" data-role="dropdown-listbox">
+                    <div class="dropdown--header"><span>Platform filter</span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close platform filter">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                        <li role="option" class="dropdown--option platform-selector-option jvm-like" tabindex="0">
+                            <label class="checkbox">
+                                <input type="checkbox" class="checkbox--input" id=":composeApp/jvmMain"
+                                       data-filter=":composeApp/jvmMain"/>
+                                <span class="checkbox--icon"></span>
+                                jvm
+                            </label>
+                        </li>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </div>
+            <button class="navigation-controls--btn navigation-controls--btn_theme" id="theme-toggle-button"
+                    type="button">Switch theme
+            </button>
+            <div class="navigation-controls--btn navigation-controls--btn_search" id="searchBar" role="button">Search in
+                API
+            </div>
+        </div>
+    </nav>
+        <div id="container">
+            <div class="sidebar" id="leftColumn">
+                <div class="dropdown theme-dark_mobile" data-role="dropdown" id="toc-dropdown">
+                    <ul role="listbox" id="toc-listbox" class="dropdown--list dropdown--list_toc-list"
+                        data-role="dropdown-listbox">
+                        <div class="dropdown--header">
+                            <span>
+                                    composeApp
+                            </span>
+                            <button class="button" data-role="dropdown-toggle" aria-label="Close table of contents">
+                                <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                            </button>
+                        </div>
+                        <div class="sidebar--inner" id="sideMenu"></div>
+                    </ul>
+                    <div class="dropdown--overlay"></div>
+                </div>
+            </div>
+            <div id="main">
+<div class="main-content" data-page-type="package" id="content" pageIds="composeApp::com.astnova.audio.tune.model////PointingToDeclaration//-995948804">
+  <div class="breadcrumbs"><a href="../../index.html">composeApp</a><span class="delimiter">/</span><span class="current">com.astnova.audio.tune.model</span></div>
+  <div class="cover ">
+    <h1 class="cover"><span><span>Package-level</span></span> <span><span>declarations</span></span></h1>
+  </div>
+  <div class="tabbedcontent">
+    <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="TYPE">Types</button></div>
+    <div class="tabs-section-body">
+      <div data-togglable="TYPE">
+        <h2 class="">Types</h2>
+        <div class="table"><a data-name="-1980581291%2FClasslikes%2F-995948804" anchor-label="ANFilter" id="-1980581291%2FClasslikes%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+          <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-a-n-filter/index.html"><span><span>ANFilter</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1980581291%2FClasslikes%2F-995948804"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":composeApp/jvmMain"><div class="symbol monospace"><span class="token keyword">class </span><a href="-a-n-filter/index.html">ANFilter</a> : <a href="-jsonize/index.html">Jsonize</a></div><div class="brief "><p class="paragraph">Root configuration model for an Astnova Audio Filter project.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="223009600%2FClasslikes%2F-995948804" anchor-label="ANFilterChannelLayout" id="223009600%2FClasslikes%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+          <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-a-n-filter-channel-layout/index.html"><span>ANFilter</span><wbr></wbr><span>Channel</span><wbr></wbr><span><span>Layout</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="223009600%2FClasslikes%2F-995948804"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":composeApp/jvmMain"><div class="symbol monospace"><span class="token keyword">class </span><a href="-a-n-filter-channel-layout/index.html">ANFilterChannelLayout</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span class="token keyword">val </span>chMode<span class="token operator">: </span><a href="../com.astnova.audio.tune.model.enum/-filter-mode/index.html">FilterMode</a><span class="token operator"> = </span>FilterMode.Default</span></span><span class="token punctuation">)</span> : <a href="-jsonize/index.html">Jsonize</a></div><div class="brief "><p class="paragraph">Manages the routing and layout of audio channels for a specific filter mode.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1056025851%2FClasslikes%2F-995948804" anchor-label="Channel" id="-1056025851%2FClasslikes%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+          <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-channel/index.html"><span><span>Channel</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1056025851%2FClasslikes%2F-995948804"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":composeApp/jvmMain"><div class="symbol monospace"><span class="token keyword">class </span><a href="-channel/index.html">Channel</a> : <a href="-channel-base/index.html">ChannelBase</a></div><div class="brief "><p class="paragraph">Represents a specific audio channel (e.g., Front Left, Rear Right) in the tuning system.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1034891468%2FClasslikes%2F-995948804" anchor-label="ChannelBase" id="-1034891468%2FClasslikes%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+          <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-channel-base/index.html"><span>Channel</span><wbr></wbr><span><span>Base</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1034891468%2FClasslikes%2F-995948804"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":composeApp/jvmMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">class </span><a href="-channel-base/index.html">ChannelBase</a> : <a href="-jsonize/index.html">Jsonize</a></div><div class="brief "><p class="paragraph">Abstract base class for audio channel-like objects.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="283234398%2FClasslikes%2F-995948804" anchor-label="ChannelGroup" id="283234398%2FClasslikes%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+          <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-channel-group/index.html"><span>Channel</span><wbr></wbr><span><span>Group</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="283234398%2FClasslikes%2F-995948804"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":composeApp/jvmMain"><div class="symbol monospace"><span class="token keyword">class </span><a href="-channel-group/index.html">ChannelGroup</a> : <a href="-channel-base/index.html">ChannelBase</a></div><div class="brief "><p class="paragraph">Represents a logical group of audio channels (e.g., Stereo Pair L/R, or a Surround Group).</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="119207716%2FClasslikes%2F-995948804" anchor-label="ChannelOp" id="119207716%2FClasslikes%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+          <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-channel-op/index.html"><span>Channel</span><wbr></wbr><span><span>Op</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="119207716%2FClasslikes%2F-995948804"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":composeApp/jvmMain"><div class="symbol monospace"><span class="token keyword">class </span><a href="-channel-op/index.html">ChannelOp</a> : <a href="-jsonize/index.html">Jsonize</a></div><div class="brief "><p class="paragraph">Represents an operation or transformation applied to an audio channel.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1801818665%2FClasslikes%2F-995948804" anchor-label="FIRConfig" id="-1801818665%2FClasslikes%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+          <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-f-i-r-config/index.html"><span><span>FIRConfig</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1801818665%2FClasslikes%2F-995948804"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":composeApp/jvmMain"><div class="symbol monospace"><span class="token keyword">class </span><a href="-f-i-r-config/index.html">FIRConfig</a> : <a href="-jsonize/index.html">Jsonize</a></div><div class="brief "><p class="paragraph">Configuration for Finite Impulse Response (FIR) filtering.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-356434467%2FClasslikes%2F-995948804" anchor-label="IDF" id="-356434467%2FClasslikes%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+          <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-i-d-f/index.html"><span><span>IDF</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-356434467%2FClasslikes%2F-995948804"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":composeApp/jvmMain"><div class="symbol monospace"><span class="token keyword">class </span><a href="-i-d-f/index.html">IDF</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span class="token keyword">val </span>name<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Instrument Definition File (IDF) parser and manager.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1514747820%2FClasslikes%2F-995948804" anchor-label="IDFCategoryItem" id="1514747820%2FClasslikes%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+          <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-i-d-f-category-item/index.html"><span>IDFCategory</span><wbr></wbr><span><span>Item</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1514747820%2FClasslikes%2F-995948804"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":composeApp/jvmMain"><div class="symbol monospace"><span class="token keyword">data </span><span class="token keyword">class </span><a href="-i-d-f-category-item/index.html">IDFCategoryItem</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span class="token keyword">val </span>name<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>index<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Represents a single filter item within an <a href="-i-d-f/index.html">IDF</a> category.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1941944551%2FClasslikes%2F-995948804" anchor-label="IDFFilterCategory" id="1941944551%2FClasslikes%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+          <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-i-d-f-filter-category/index.html"><span>IDFFilter</span><wbr></wbr><span><span>Category</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1941944551%2FClasslikes%2F-995948804"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":composeApp/jvmMain"><div class="symbol monospace"><span class="token keyword">data </span><span class="token keyword">class </span><a href="-i-d-f-filter-category/index.html">IDFFilterCategory</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span class="token keyword">val </span>name<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Represents a logical grouping of filters (e.g., &quot;EQ&quot;, &quot;Dynamic&quot;).</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1550976188%2FClasslikes%2F-995948804" anchor-label="Jsonize" id="1550976188%2FClasslikes%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+          <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-jsonize/index.html"><span><span>Jsonize</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1550976188%2FClasslikes%2F-995948804"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":composeApp/jvmMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">class </span><a href="-jsonize/index.html">Jsonize</a></div><div class="brief "><p class="paragraph">Interface/Base class for objects that can be serialized to and from JSON.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1622419376%2FClasslikes%2F-995948804" anchor-label="SubIIRFilter" id="-1622419376%2FClasslikes%2F-995948804" data-filterable-set=":composeApp/jvmMain"></a>
+          <div class="table-row" data-filterable-current=":composeApp/jvmMain" data-filterable-set=":composeApp/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-sub-i-i-r-filter/index.html"><span>Sub</span><wbr></wbr><span><span>IIRFilter</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1622419376%2FClasslikes%2F-995948804"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":composeApp/jvmMain"><div class="symbol monospace"><span class="token keyword">class </span><a href="-sub-i-i-r-filter/index.html">SubIIRFilter</a> : <a href="-jsonize/index.html">Jsonize</a></div><div class="brief "><p class="paragraph">Configuration for a secondary Infinite Impulse Response (IIR) filter, typically a Biquad.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    <div class="footer">
+        <a href="#content" id="go-to-top-link" class="footer--button footer--button_go-to-top"></a>
+        <span>© 2026 Copyright</span>
+        <span class="pull-right">
+            <span>Generated by </span>
+            <a class="footer--link footer--link_external" href="https://github.com/Kotlin/dokka">
+                <span>dokka</span>
+            </a>
+        </span>
+    </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
